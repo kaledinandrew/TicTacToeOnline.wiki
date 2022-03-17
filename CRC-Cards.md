@@ -18,12 +18,19 @@
 Взаимодействует: [SessionListener](), [Console]()
 
 
-### interface SessionListener
-Это интерфейс, нужен для применения паттерна "наблюдатель". С его помощью клиент опрашивает сессию об изменениях поля.
+### Console (client)
+
+*Fields:*
+- Session: [GameSession]()
 
 *Methods:*
-- getUpdate()
-- postUpdate()
+- Connect to a session
+- Update field (with new info from GameSession)
+- Place X or O in empty cell (см. `User.Place`)
+- Show result of a session
+- Show field - отображает игровое поле на консоль
+
+Взаимодействует: [User](), [GameField](), [SessionListener]()
 
 
 ### GameField
@@ -52,6 +59,14 @@
 Взаимодействует: [GameField]()
 
 
+### interface SessionListener
+Это интерфейс, нужен для применения паттерна "наблюдатель". С его помощью клиент опрашивает сессию об изменениях поля.
+
+*Methods:*
+- getUpdate()
+- postUpdate()
+
+
 ### GameSession
 Класс обозначает одну игру (сессию), содержит информацию о том, кто играет, на каком поле, а также данные о продолжительности игры и результате.
 
@@ -66,21 +81,6 @@
 - Check if session is finished
 
 Взаимодействует: [User](), [SessionListener](), [Console](), [Database]().
-
-
-### Console (client)
-
-*Fields:*
-- Session: [GameSession]()
-
-*Methods:*
-- Connect to a session
-- Update field (with new info from GameSession)
-- Place X or O in empty cell (см. `User.Place`)
-- Show result of a session
-- Show field - отображает игровое поле на консоль
-
-Взаимодействует: [User](), [GameField](), [SessionListener]()
 
 
 ### UserDatabase
