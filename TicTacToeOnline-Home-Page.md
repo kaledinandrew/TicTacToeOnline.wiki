@@ -1,5 +1,3 @@
-## TicTacToeOnline
-
 * [User Stories](https://github.com/kaledinandrew/TicTacToeOnline/wiki/User-Stories)
 * [CRC-Cards](https://github.com/kaledinandrew/TicTacToeOnline/wiki/CRC-Cards)
 * [UML](https://github.com/kaledinandrew/TicTacToeOnline/wiki/UML)
