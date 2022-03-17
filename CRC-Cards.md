@@ -1,7 +1,7 @@
-## CRC-cards
+# CRC-cards
 
 
-### User
+## User
 Класс обозначает пользователя, содержит его характеристики и базовые методы, необходимые для игры.
 
 *Fields:*
@@ -18,7 +18,7 @@
 Взаимодействует: [SessionListener](), [Console]()
 
 
-### Console (client)
+## Console (client)
 
 *Fields:*
 - Session: [GameSession]()
@@ -33,7 +33,7 @@
 Взаимодействует: [User](), [GameField](), [SessionListener]()
 
 
-### GameField
+## GameField
 Класс обозначает игровое поле
 
 *Fields:*
@@ -45,7 +45,7 @@
 
 Взаимодействует: [SessionListener](), [User](), [Rules]()
 
-### Rules
+## Rules
 Класс содержит свод правил для победы, поражения, ничьи. 
 
 *Fields:*
@@ -59,7 +59,7 @@
 Взаимодействует: [GameField]()
 
 
-### interface SessionListener
+## interface SessionListener
 Это интерфейс, нужен для применения паттерна "наблюдатель". С его помощью клиент опрашивает сессию об изменениях поля.
 
 *Methods:*
@@ -67,7 +67,7 @@
 - postUpdate()
 
 
-### GameSession
+## GameSession
 Класс обозначает одну игру (сессию), содержит информацию о том, кто играет, на каком поле, а также данные о продолжительности игры и результате.
 
 *Fields:*
@@ -83,13 +83,13 @@
 Взаимодействует: [User](), [SessionListener](), [Console](), [Database]().
 
 
-### UserDatabase
+## UserDatabase
 Хранилище информации об игроках
 
 Взаимодействует: [User](), [GameSession]()
 
 
-### GameHistoryDatabase
+## GameHistoryDatabase
 Хранилище информации о проведенных играх
 
 Взаимодействует: [User](), [GameSession]()
