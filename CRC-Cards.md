@@ -43,15 +43,10 @@
 *Methods:*
 - drawOnUpdate()
 
-Взаимодействует: [SessionListener](), [User](), [Rules]()
+Взаимодействует: [SessionObserver](), [User](), [Rules]()
 
 ## Rules
 Класс содержит свод правил для победы, поражения, ничьи. 
-
-*Fields:*
-- WhenVictory
-- WhenDraw
-- WhenLose
 
 *Methods:*
 - checkForWinning/checkForLoosing()
@@ -59,7 +54,7 @@
 Взаимодействует: [GameField]()
 
 
-## interface SessionListener
+## interface SessionObserver
 Это интерфейс, нужен для применения паттерна "наблюдатель". С его помощью клиент опрашивает сессию об изменениях поля.
 
 *Methods:*
@@ -80,7 +75,7 @@
 *Methods:*
 - Check if session is finished
 
-Взаимодействует: [User](), [SessionListener](), [Console](), [Database]().
+Взаимодействует: [User](), [SessionObserver](), [Console](), [Database]().
 
 
 ## UserDatabase
